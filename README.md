@@ -36,3 +36,30 @@ ls *.apk	:List only the APK files in that folder
 mkdir apk_out:	Make a new empty folder called apk_out
 unzip F-Droid.apk -d apk_out:Open the APK and put its files into apk_out
 ls apk_out:List what's inside the apk_out folder
+
+
+
+python installation work
+The big picture
+
+You want to become a cybersecurity analyst. For your major project, you're building a tool called LoanGuard. You give it a suspicious Android app file (APK), and it tells you whether the app is dangerous.
+
+What is Terminal?
+Terminal is a black window on your Mac where you give instructions by typing, instead of clicking. It's like texting your computer. We use it because that's how developers and analysts work.
+
+What is Python?
+Python is a programming language, the language we use to write LoanGuard. Just as you speak Kannada or English to a person, you write Python to tell a computer what to do.
+
+What is Androguard?
+It's a ready-made tool, made by other people, that can read inside an APK. We use it so we don't have to write that part from scratch.
+
+What is the script?
+A script is a small Python program, a file with instructions. Ours says: "Open this APK, and print its name and permissions." That's the first small piece of LoanGuard.
+
+Where do you write it?
+You don't write it in any app. You paste it into Terminal, and Terminal creates the file for you. That's the only place.
+
+What you're doing today, in one line
+You're teaching your Mac to read an app's permission list automatically, which is exactly what a security analyst does.
+
+Don't worry about the rest right now. If today feels too heavy, you can stop after getting Python installed. Learning the TryHackMe rooms is already good progress.
